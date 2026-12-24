@@ -1,0 +1,41 @@
+{
+  "page": "https://barilifestyle.com/tips/",
+  "mood": "energetic",
+  "hook1": "כלי חדש בכל יום.",
+  "hook2": "30 ימים, בלי חזרות.",
+  "hook_image": "statue-tall.jpg",
+  "slides": [
+    {
+      "images": [
+        "steps-body-soul.jpg"
+      ],
+      "fit": true,
+      "text": "<b>הכלי של היום</b> משיטת BariMF מחכה באתר"
+    },
+    {
+      "images": [
+        "million-bite.jpg"
+      ],
+      "fit": true,
+      "text": "<b>30 כלים וטיפים</b> בחמישה נושאים"
+    },
+    {
+      "images": [
+        "drinking-straw.jpg"
+      ],
+      "fit": true,
+      "text": "תזונה ושתייה, תנועה, מנטלי, <b>סביבה ושגרה</b>"
+    },
+    {
+      "images": [
+        "head-path.jpg"
+      ],
+      "fit": true,
+      "text": "שתפו בוואטסאפ או <b>הורידו כתמונה</b>"
+    }
+  ],
+  "cta": "לכלי של היום באתר",
+  "cta_image": "selfie.jpg",
+  "caption_ig": "כל יום מחכה באתר כלי או טיפ אחר משיטת BariMF: 30 ימים, בלי חזרות, בחמישה נושאים. אפשר לשתף כל כלי בוואטסאפ או להוריד אותו כתמונה.\nאיזה נושא הכי מעניין אתכם עכשיו? 👇\n👈 הכלי של היום: קישור בביו · barilifestyle.com\n#BariMF #BariLifestyle #טיפים #ניתוחבריאטרי #חוסןמנטלי",
+  "caption_fb": "כל יום מחכה באתר כלי או טיפ אחר משיטת BariMF: 30 ימים, בלי חזרות, בחמישה נושאים. אפשר לשתף כל כלי בוואטסאפ או להוריד אותו כתמונה.\nאיזה נושא הכי מעניין אתכם עכשיו? 👇\n👈 הכלי של היום: https://barilifestyle.com/tips/?utm_source=facebook&utm_medium=social&utm_campaign=saturday_site\n#BariMF #BariLifestyle #טיפים #ניתוחבריאטרי #חוסןמנטלי"
+}
