@@ -1,0 +1,20 @@
+{
+  "scene": "בית קפה חמים ביום גשום, אישה אוכלת ארוחת צהריים בריאה",
+  "detail": "שותה מים באמצע הארוחה (מזלג ביד אחת, כוס ביד השנייה)",
+  "product": "הספר \"קצר ולעניין\"",
+  "gemini_prompt": "Detailed warm retro hand-drawn illustration, 16:9 landscape, cozy and full of small details (hidden-object puzzle style). A cozy neighbourhood café on a rainy winter afternoon: wooden tables, a barista behind the counter, pastries in a glass display, hanging plants, a small bookshelf, umbrellas in a stand by the door, rain on the big front window and a cat sleeping on the windowsill. Other customers talk with each other or read a book; nobody else is eating. At a small table on the left side of the café (not in the centre, not large in the frame), a woman in her forties eats a healthy lunch from a small plate: grilled chicken, salad and vegetables. The odd detail: at the same moment she holds a forkful of food in her right hand and, with her left hand, drinks from a tall glass of water at her lips — eating and drinking together. Everything else in the scene must be completely normal and logical — only ONE subtle odd detail. No text, letters, labels or logos anywhere. Normal anatomy, every animal has one tail, no extra hands.",
+  "caption": "יש פרט אחד בתמונה שכל מי שעבר ניתוח בריאטרי חייב לזהות 👀\nרוב האנשים מפספסים אותו בפעם הראשונה.\nמצאתם? כתבו בתגובות 👇 (התשובה מחר)\n#מצאואתהפרט #ניתוחבריאטרי #BariLifestyle #BariMF #הרגליםאחריניתוח",
+  "reveal_fb": "✅ התשובה: השתייה באמצע הארוחה! תודה לכל מי שמצא 🙌\nאחרי ניתוח בריאטרי מפרידים בין שתייה לאכילה, לפי הנחיית הצוות המטפל. הקושי הוא לא הידע אלא ההרגל: היד מגיעה לכוס לבד, אחרי שנים של \"ביס ושלוק\".\nטיפ להיום: בזמן הארוחה הרחיקו את הכוס מהשולחן, ותנו לה מקום קבוע לשתייה לפני הארוחה ואחריה, לפי ההנחיה שקיבלתם.\nאם זיהיתם את עצמכם, זה בדיוק מה שהספר \"קצר ולעניין\" עוזר לשנות: מדריך מעשי להרגלים של החיים אחרי ניתוח שרוול.\n👈 https://barilifestyle.com/?utm_source=facebook&utm_medium=social&utm_campaign=puzzle",
+  "reveal_ig": "✅ התשובה: השתייה באמצע הארוחה! תודה לכל מי שמצא 🙌\nאחרי ניתוח בריאטרי מפרידים בין שתייה לאכילה, לפי הנחיית הצוות המטפל. הקושי הוא לא הידע אלא ההרגל: היד מגיעה לכוס לבד, אחרי שנים של \"ביס ושלוק\".\nטיפ להיום: בזמן הארוחה הרחיקו את הכוס מהשולחן, ותנו לה מקום קבוע לשתייה לפני הארוחה ואחריה, לפי ההנחיה שקיבלתם.\nאם זיהיתם את עצמכם, זה בדיוק מה שהספר \"קצר ולעניין\" עוזר לשנות: מדריך מעשי להרגלים של החיים אחרי ניתוח שרוול.\n👈 קישור בביו · barilifestyle.com",
+  "corner": "br",
+  "note": "logo card covers the Gemini watermark (bottom-right)",
+  "approved": "25.12.2026",
+  "answer_image": "puzzles/2027-01-12-answer.jpg",
+  "answer_circle": [
+    198,
+    445,
+    100,
+    80
+  ],
+  "reveal_mode": "new post with answer image, approved 25.12.2026"
+}
